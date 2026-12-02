@@ -1,0 +1,407 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: sans-serif;
+    font-family: 'comfortaa',sans-serif;
+    -webkit-user-select: none;
+    user-select: none;
+    scroll-behavior: smooth;
+}
+button{
+     background-color: #1f9d3a;
+    border: none;
+    color:#fff;
+    padding:15px 32px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.card{
+    border-radius: 14px;
+    padding: 18px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    min-height:230px;
+    
+}
+.button:hover{
+    scale:1.1;
+    transform: translateY(-2px);
+    background-color: #1f9d3a;
+    box-shadow: 0 8px 20px rgba(84, 245, 30, 0.3);
+
+}
+.top{
+        font-size: 35px;
+    font-weight: 800;
+    color:#222222;
+    text-transform: capitalize;
+}
+nav{
+    display:flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgba(255,255,255,0.703);
+    -webkit-backdrop-filter: blur(30px);
+    backdrop-filter: blur(30px);
+    width:100%;
+    z-index: 1000;
+    height:50px;
+    position: fixed;
+    top:0;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+i{
+    font-size: 30px;
+    color:#1f733a;
+}
+.logo h3{
+    color:#2c5539;
+}
+.nav a{
+    text-decoration: none;
+    padding:13px;
+    margin:20px;
+    color:#1f733a;
+    size:30px;
+    transition:all 0.8s  ease ;
+    font-weight: 700;
+}
+.nav a:hover{
+    background-color: #248643;
+    color:#fff;
+    border:none;
+}
+.home-page{
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding :0 6%;
+    margin-bottom: 40px;
+    background-image: url(images/3fe372dc-c873-4c2e-8d79-b41b8df85fa7.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.home-page h3{
+    font-size: 50px;
+    color:#1f1f1f;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+.home-page h2{
+    font-size: 60px;
+    color:rgb(184, 125, 15);
+    letter-spacing: 0.5px;
+    font-weight: 700;
+    margin-top: 20px;
+    margin-bottom: 14px;
+}
+.home-page h4{
+    font-size: 40px;
+    color:#000;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+    margin-top: 20px;
+    margin-bottom: 60px;
+}
+.home-page button{
+    background-color: #f5931e;
+    color: #ffffff;
+    border: none;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 16px 40px;
+    border-radius: 50px;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+    box-shadow: 0 8px 20px rgba(245, 147, 30, 0.3);
+    transition: all 0.3s ease;
+}
+.home-page button:hover{
+    scale: 1.1;
+    background-color: #e08010;
+}
+/* categories page */
+.categories{
+    padding: 50px 8%;
+    background-color: #ffffff;
+}
+.categories .container{
+    display: grid;
+    max-width: 1150px;
+    margin: 0 auto;
+    grid-template-columns: repeat(5,1fr);
+    gap:22px;
+}
+.categories .top{
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.categories .card img{
+    width:145px;
+    height:145px;
+    object-fit: contain;
+    margin-bottom: 20px;
+    mix-blend-mode: multiply; /* يدمج خلفية الصورة البيضاء مع لون الكارت */
+}
+.categories .card h5{
+    font-size: 16px;
+    color:#000;
+    margin:auto;
+    text-align: center;
+    font-weight: 400;
+
+}
+.categories .card p{
+    display: flex;
+    color:#000;
+    text-align: center;
+    justify-content: center;
+    font-weight: 800;
+}
+ .card1{background-color: #f5931e;}
+ .card2{background-color: #1f9d3a;}
+ .card3{ background-color: burlywood;}
+ .card4{ background-color: rgb(145, 99, 29);}
+ .card5{ background-color: rgb(194, 103, 118);}
+ .card6{background-color: rgb(107, 29, 107);}
+ .card:hover{
+    scale:1.2;
+    border: none;
+    box-shadow: 0 8px 20px rgba(84, 245, 30, 0.3);
+}
+/* most popular cards */
+.products {
+    background-color: azure;
+    padding: 70px 8%;
+}
+
+.products .container {
+    max-width: 1150px; /* يمنع تمدد الكروت الـ 3 بشكل مبالغ فيه على الشاشات الكبيرة */
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.products .top {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+/* تنسيق الكارت الأبيض */
+.products .card {
+    position: relative;
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px 18px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* لمحاذاة النصوص لليسار */
+    text-align: left;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.products .card:hover {
+    scale: 1; /* لإلغاء التكبير الزائد من كود الكارت العام */
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.09);
+}
+
+/* شارة الخصم (-30%) */
+.products .card .discount {
+    position: absolute;
+    top: 15px;
+    left: 0;
+    background-color: #f5931e;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 14px 4px 10px;
+    -webkit-clip-path: polygon(0 0, 100% 0, 88% 50%, 100% 100%, 0 100%);
+    clip-path: polygon(0 0, 100% 0, 88% 50%, 100% 100%, 0 100%);
+}
+
+/* أيقونة القلب أعلى اليمين */
+.products .card i.wishlist-icon {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 18px;
+    color: #f5931e;
+    cursor: pointer;
+}
+
+/* صورة المنتج */
+.products .container img {
+    width: 145px;
+    height: 145px;
+    object-fit: contain;
+    align-self: center; /* لتوسيط الصورة أفقياً داخل الكارت */
+    margin: 18px 0 14px;
+    mix-blend-mode: multiply;
+}
+
+/* كلمة Fresh items */
+.products .card .category-tag {
+    display: block;
+    font-size: 12px;
+    color: #666666;
+    margin-bottom: 6px;
+}
+
+/* اسم المنتج */
+.products .container h5 {
+    font-size: 16px;
+    color: #222222;
+    margin: 0 0 10px 0;
+    text-align: left;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+/* السعر */
+.products .card .price {
+    font-size: 15px;
+    font-weight: 700;
+    color: #f5931e;
+    text-align: left;
+}
+
+.products .card .price span {
+    color: #222222;
+    font-weight: 600;
+}
+
+/* أيقونة السلة الخضراء أسفل اليمين */
+.products .card i.cart-icon {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background-color: #1f9d3a;
+    color: #ffffff;
+    font-size: 15px;
+    padding: 12px 14px;
+    border-top-left-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.products .card i.cart-icon:hover {
+    background-color: #177c2d;
+}
+/* about */
+.about{
+    display: flex;
+    max-width: 1150;
+    margin:80px auto;
+    padding:0 20px;
+    gap:50px;
+    justify-content: space-between;
+}
+.about img {
+    width: 80%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 14px;
+    -webkit-user-drag: none;
+}
+.content {
+    width:47%;
+}
+.content h2{
+    font-size: 25px;
+    line-height: 40px;
+    margin-top: 30px;
+}
+.content h1{
+    color:#ff8000;
+    font-size: 60px;
+    margin: 10px 0;
+}
+/* ================= Footer Section ================= */
+footer {
+    background-color: #eef8f1;
+    padding: 40px 8%;
+    margin-top: 80px;
+    border-top: 1px solid #d5ecd9;
+}
+
+footer .container {
+    max-width: 1150px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+footer .logo h2 {
+    color: #2c5539;
+    font-size: 22px;
+}
+
+footer .social {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+footer .social a {
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+footer .social a i {
+    font-size: 24px;
+    color: #1f9d3a;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+footer .social a:hover i {
+    color: #f5931e;
+    transform: translateY(-3px);
+}
+
+footer .footer-title {
+    font-size: 14px;
+    color: #444444;
+    font-weight: 500;
+}
+
+footer .footer-title span {
+    color: #1f733a;
+    font-weight: 700;
+}
+
+/* تجاوب الشاشات الصغيرة */
+@media (max-width: 768px) {
+    footer .container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
